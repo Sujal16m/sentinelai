@@ -1,0 +1,8 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "judge": "openai/gpt-oss-120b",
+  "n_reports": 0,
+  "mean_faithfulness": null,
+  "fully_supported_reports": null,
+  "detail": []
+}

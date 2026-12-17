@@ -1,0 +1,192 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "baseline_full": {
+    "n": 200,
+    "precision": 0.833,
+    "recall": 0.05,
+    "fpr": 0.01,
+    "accuracy": 0.52,
+    "f1": 0.094,
+    "tp": 5,
+    "fp": 1,
+    "tn": 99,
+    "fn": 95
+  },
+  "baseline_sample": {
+    "n": 30,
+    "precision": 1.0,
+    "recall": 0.067,
+    "fpr": 0.0,
+    "accuracy": 0.533,
+    "f1": 0.126,
+    "tp": 1,
+    "fp": 0,
+    "tn": 15,
+    "fn": 14
+  },
+  "pipeline": {
+    "n": 30,
+    "precision": 0.722,
+    "recall": 0.867,
+    "fpr": 0.333,
+    "accuracy": 0.767,
+    "f1": 0.788,
+    "tp": 13,
+    "fp": 5,
+    "tn": 10,
+    "fn": 2
+  },
+  "errors": 0,
+  "predictions": [
+    {
+      "url": "https://myscore.secure-scores.co/landingPage/2/bab73c28f86011f191240a58a9feac02",
+      "label": 1,
+      "verdict": "suspicious"
+    },
+    {
+      "url": "https://pub-f6856f3d88234137bd155e2b201a746e.r2.dev/index.html",
+      "label": 1,
+      "verdict": "suspicious"
+    },
+    {
+      "url": "https://pub-10457e7e6b8d42279b1152fa77e6eee0.r2.dev/index.html",
+      "label": 1,
+      "verdict": "suspicious"
+    },
+    {
+      "url": "https://pub-4855794bab3f44ff864513d537421da4.r2.dev/index.html",
+      "label": 1,
+      "verdict": "suspicious"
+    },
+    {
+      "url": "https://pub-ed63458a17e048da8587e5eb322d4fa7.r2.dev/index.html",
+      "label": 1,
+      "verdict": "suspicious"
+    },
+    {
+      "url": "https://dorkari-velzuko-zermani.pages.dev/",
+      "label": 1,
+      "verdict": "suspicious"
+    },
+    {
+      "url": "https://pub-1d7a1fed18614b419641f48d1c598e79.r2.dev/index.html",
+      "label": 1,
+      "verdict": "suspicious"
+    },
+    {
+      "url": "https://mimagyarok.hu/swisspass/card.php",
+      "label": 1,
+      "verdict": "benign"
+    },
+    {
+      "url": "http://pp.fixonget.com/authflow/password-recovery/?country.x=US&locale.x=en_US&pwrMayflyId=pwr%3Acf49d489fca34859979f6b3d4725913f&redirectUri=%252Fsignin%252F",
+      "label": 1,
+      "verdict": "malicious"
+    },
+    {
+      "url": "https://myscore.secure-scores.co/landingPage/2/babc376ef86011f191240a58a9feac02",
+      "label": 1,
+      "verdict": "malicious"
+    },
+    {
+      "url": "http://adrenalin.win/",
+      "label": 1,
+      "verdict": "suspicious"
+    },
+    {
+      "url": "https://mimagyarok.hu/swisspass/",
+      "label": 1,
+      "verdict": "benign"
+    },
+    {
+      "url": "https://www.34907436365.com/",
+      "label": 1,
+      "verdict": "suspicious"
+    },
+    {
+      "url": "https://pub-2686d36d9f4d4a70b27c351df66dd1da.r2.dev/index.html",
+      "label": 1,
+      "verdict": "suspicious"
+    },
+    {
+      "url": "https://pub-d477ef7483a9463f8c8d77797c65b3ca.r2.dev/index.html",
+      "label": 1,
+      "verdict": "suspicious"
+    },
+    {
+      "url": "https://bancodevenezuela.com/about",
+      "label": 0,
+      "verdict": "benign"
+    },
+    {
+      "url": "https://virginm.net/products",
+      "label": 0,
+      "verdict": "benign"
+    },
+    {
+      "url": "https://douban.com/login",
+      "label": 0,
+      "verdict": "suspicious"
+    },
+    {
+      "url": "https://geeksforgeeks.org/signin",
+      "label": 0,
+      "verdict": "suspicious"
+    },
+    {
+      "url": "https://enacdn.net/help/contact",
+      "label": 0,
+      "verdict": "benign"
+    },
+    {
+      "url": "https://vercel-dns.com/",
+      "label": 0,
+      "verdict": "benign"
+    },
+    {
+      "url": "https://e621.net/help/contact",
+      "label": 0,
+      "verdict": "benign"
+    },
+    {
+      "url": "https://pananames.com/about",
+      "label": 0,
+      "verdict": "benign"
+    },
+    {
+      "url": "https://cricbuzz.com/",
+      "label": 0,
+      "verdict": "benign"
+    },
+    {
+      "url": "https://thenextweb.com/login",
+      "label": 0,
+      "verdict": "malicious"
+    },
+    {
+      "url": "https://cloudflarestatus.com/help/contact",
+      "label": 0,
+      "verdict": "benign"
+    },
+    {
+      "url": "https://metro.co.uk/signin",
+      "label": 0,
+      "verdict": "malicious"
+    },
+    {
+      "url": "https://qualtrics.com/",
+      "label": 0,
+      "verdict": "benign"
+    },
+    {
+      "url": "https://cloudflare-dns.com/login",
+      "label": 0,
+      "verdict": "suspicious"
+    },
+    {
+      "url": "https://msftncsi.com/help/contact",
+      "label": 0,
+      "verdict": "benign"
+    }
+  ]
+}

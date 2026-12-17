@@ -1,0 +1,13 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  quality-gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install pytest pydantic requests python-dotenv langgraph
+      # Offline eval gates (no API keys needed): heuristic recall/FPR, injection-detection rate,
+      # reviewer loop, verdict floor vs. 20 injection payloads (fake LLM). A regression fails the build.
+      - run: python -m pytest -q tests
